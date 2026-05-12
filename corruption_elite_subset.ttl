@@ -1,0 +1,876 @@
+@prefix : <http://example.org/corruption_elite_pakistan_subset#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+
+<http://example.org/corruption_elite_pakistan_subset#> rdf:type owl:Ontology .
+
+:Asset rdf:type owl:Class .
+:Document rdf:type owl:Class .
+:Location rdf:type owl:Class .
+:Organization rdf:type owl:Class .
+:Other rdf:type owl:Class .
+:Person rdf:type owl:Class .
+
+:allegedly_used rdf:type owl:ObjectProperty ;
+    rdfs:label "allegedly used" .
+
+:were_accused_of rdf:type owl:ObjectProperty ;
+    rdfs:label "were accused of" .
+
+:were_criticised_for rdf:type owl:ObjectProperty ;
+    rdfs:label "were criticised for" .
+
+:were_linked_to rdf:type owl:ObjectProperty ;
+    rdfs:label "were linked to" .
+
+:were_convicted_of rdf:type owl:ObjectProperty ;
+    rdfs:label "were convicted of" .
+
+:oversaw_misappropriation_of rdf:type owl:ObjectProperty ;
+    rdfs:label "oversaw misappropriation of" .
+
+:investigated_for rdf:type owl:ObjectProperty ;
+    rdfs:label "investigated for" .
+
+:was_sentenced_for rdf:type owl:ObjectProperty ;
+    rdfs:label "was sentenced for" .
+
+:was_charged_with rdf:type owl:ObjectProperty ;
+    rdfs:label "was charged with" .
+
+:were_accused_of_facilitating rdf:type owl:ObjectProperty ;
+    rdfs:label "were accused of facilitating" .
+
+:were_found_responsible_for rdf:type owl:ObjectProperty ;
+    rdfs:label "were found responsible for" .
+
+:faced_allegations_of rdf:type owl:ObjectProperty ;
+    rdfs:label "faced allegations of" .
+
+:were_alleged_to_have_laundered rdf:type owl:ObjectProperty ;
+    rdfs:label "were alleged to have laundered" .
+
+:was_implicated_in rdf:type owl:ObjectProperty ;
+    rdfs:label "was implicated in" .
+
+:reported_embezzling rdf:type owl:ObjectProperty ;
+    rdfs:label "reported embezzling" .
+
+:were_fined_for rdf:type owl:ObjectProperty ;
+    rdfs:label "were fined for" .
+
+:were_suspected_of rdf:type owl:ObjectProperty ;
+    rdfs:label "were suspected of" .
+
+:were_reported_to_have_benefited_from rdf:type owl:ObjectProperty ;
+    rdfs:label "were reported to have benefited from" .
+
+:were_indicted_for rdf:type owl:ObjectProperty ;
+    rdfs:label "were indicted for" .
+
+:were_involved_in rdf:type owl:ObjectProperty ;
+    rdfs:label "were involved in" .
+
+:Military_owned_enterprises rdf:type :Other ;
+    rdfs:label "Military-owned enterprises" .
+
+:Benazir_Income_Support_Programme_BISP rdf:type :Person ;
+    rdfs:label "Benazir Income Support Programme (BISP)" .
+
+:Customs_officials rdf:type :Person ;
+    rdfs:label "Customs officials" .
+
+:Bahria_Foundation rdf:type :Organization ;
+    rdfs:label "Bahria Foundation" .
+
+:Rental_Power_Project_contractors rdf:type :Document ;
+    rdfs:label "Rental Power Project contractors" .
+
+:Pakistan_Muslim_League_Nawaz rdf:type :Location ;
+    rdfs:label "Pakistan Muslim League (Nawaz)" .
+
+:Transparency_International rdf:type :Person ;
+    rdfs:label "Transparency International" .
+
+:Pakistan_Army rdf:type :Location ;
+    rdfs:label "Pakistan Army" .
+
+:Judiciary rdf:type :Other ;
+    rdfs:label "Judiciary" .
+
+:Auditor_General_of_Pakistan_AGP rdf:type :Location ;
+    rdfs:label "Auditor General of Pakistan (AGP)" .
+
+:Media_owners rdf:type :Other ;
+    rdfs:label "Media owners" .
+
+:Punjab_bureaucracy rdf:type :Other ;
+    rdfs:label "Punjab bureaucracy" .
+
+:Political_parties_elite rdf:type :Other ;
+    rdfs:label "Political parties' elite" .
+
+:Civil_service_elites rdf:type :Other ;
+    rdfs:label "Civil service elites" .
+
+:Asif_Ali_Zardari rdf:type :Person ;
+    rdfs:label "Asif Ali Zardari" .
+
+:Pakistan_Tehreek_e_Insaf_leaders rdf:type :Location ;
+    rdfs:label "Pakistan Tehreek-e-Insaf leaders" .
+
+:Real_estate_developers rdf:type :Asset ;
+    rdfs:label "Real estate developers" .
+
+:Imran_Khan rdf:type :Person ;
+    rdfs:label "Imran Khan" .
+
+:Fauji_Foundation rdf:type :Organization ;
+    rdfs:label "Fauji Foundation" .
+
+:International_Consortium_of_Investigative_Journalists_ICIJ rdf:type :Person ;
+    rdfs:label "International Consortium of Investigative Journalists (ICIJ)" .
+
+:Tycoon_Malik_Riaz rdf:type :Person ;
+    rdfs:label "Tycoon Malik Riaz" .
+
+:Nawaz_Sharif rdf:type :Person ;
+    rdfs:label "Nawaz Sharif" .
+
+:National_Accountability_Bureau_NAB rdf:type :Person ;
+    rdfs:label "National Accountability Bureau (NAB)" .
+
+:Supreme_Court_of_Pakistan rdf:type :Location ;
+    rdfs:label "Supreme Court of Pakistan" .
+
+:Tax_officials rdf:type :Other ;
+    rdfs:label "Tax officials" .
+
+:Federal_ministers rdf:type :Other ;
+    rdfs:label "Federal ministers" .
+
+:corrupt_land_deals rdf:type :Asset ;
+    rdfs:label "corrupt land deals" .
+
+:illegal_asset_accumulation rdf:type :Asset ;
+    rdfs:label "illegal asset accumulation" .
+
+:money_laundering_via_offshore_companies rdf:type :Other ;
+    rdfs:label "money laundering via offshore companies" .
+
+:nepotistic_appointments rdf:type :Other ;
+    rdfs:label "nepotistic appointments" .
+
+:underpricing_of_state_assets rdf:type :Asset ;
+    rdfs:label "underpricing of state assets" .
+
+:evading_taxes rdf:type :Other ;
+    rdfs:label "evading taxes" .
+
+:institutional_capture rdf:type :Other ;
+    rdfs:label "institutional capture" .
+
+:illicit_wealth_accumulation_abroad rdf:type :Other ;
+    rdfs:label "illicit wealth accumulation abroad" .
+
+:abuse_of_state_gifts rdf:type :Other ;
+    rdfs:label "abuse of state gifts" .
+
+:selective_application_of_law rdf:type :Other ;
+    rdfs:label "selective application of law" .
+
+:underreporting_of_assets rdf:type :Asset ;
+    rdfs:label "underreporting of assets" .
+
+:rigging_of_contracts rdf:type :Document ;
+    rdfs:label "rigging of contracts" .
+
+:bribery_and_kickbacks rdf:type :Other ;
+    rdfs:label "bribery and kickbacks" .
+
+:obstruction_of_anti_corruption_probes rdf:type :Other ;
+    rdfs:label "obstruction of anti-corruption probes" .
+
+:preferential_contracts_to_cronies rdf:type :Document ;
+    rdfs:label "preferential contracts to cronies" .
+
+:ghost_employees_payroll_fraud rdf:type :Other ;
+    rdfs:label "ghost employees payroll fraud" .
+
+:misuse_of_public_funds rdf:type :Other ;
+    rdfs:label "misuse of public funds" .
+
+:manipulation_of_privatization_deals rdf:type :Other ;
+    rdfs:label "manipulation of privatization deals" .
+
+:diversion_of_aid_funds rdf:type :Other ;
+    rdfs:label "diversion of aid funds" .
+
+:manipulation_of_procurement_tenders rdf:type :Other ;
+    rdfs:label "manipulation of procurement tenders" .
+
+:PlaceholderEntity_1_Asset rdf:type :Asset ;
+    rdfs:label "PlaceholderEntity_1 (Asset)" .
+
+:PlaceholderEntity_2_Location rdf:type :Location ;
+    rdfs:label "PlaceholderEntity_2 (Location)" .
+
+:PlaceholderEntity_3_Location rdf:type :Location ;
+    rdfs:label "PlaceholderEntity_3 (Location)" .
+
+:PlaceholderEntity_4_Document rdf:type :Document ;
+    rdfs:label "PlaceholderEntity_4 (Document)" .
+
+:PlaceholderEntity_5_Organization rdf:type :Organization ;
+    rdfs:label "PlaceholderEntity_5 (Organization)" .
+
+:PlaceholderEntity_6_Location rdf:type :Location ;
+    rdfs:label "PlaceholderEntity_6 (Location)" .
+
+:PlaceholderEntity_7_Location rdf:type :Location ;
+    rdfs:label "PlaceholderEntity_7 (Location)" .
+
+:PlaceholderEntity_8_Location rdf:type :Location ;
+    rdfs:label "PlaceholderEntity_8 (Location)" .
+
+:PlaceholderEntity_9_Person rdf:type :Person ;
+    rdfs:label "PlaceholderEntity_9 (Person)" .
+
+:PlaceholderEntity_10_Location rdf:type :Location ;
+    rdfs:label "PlaceholderEntity_10 (Location)" .
+
+:PlaceholderEntity_11_Other rdf:type :Other ;
+    rdfs:label "PlaceholderEntity_11 (Other)" .
+
+:PlaceholderEntity_12_Document rdf:type :Document ;
+    rdfs:label "PlaceholderEntity_12 (Document)" .
+
+:PlaceholderEntity_13_Organization rdf:type :Organization ;
+    rdfs:label "PlaceholderEntity_13 (Organization)" .
+
+:PlaceholderEntity_14_Location rdf:type :Location ;
+    rdfs:label "PlaceholderEntity_14 (Location)" .
+
+:PlaceholderEntity_15_Organization rdf:type :Organization ;
+    rdfs:label "PlaceholderEntity_15 (Organization)" .
+
+:PlaceholderEntity_16_Asset rdf:type :Asset ;
+    rdfs:label "PlaceholderEntity_16 (Asset)" .
+
+:PlaceholderEntity_17_Other rdf:type :Other ;
+    rdfs:label "PlaceholderEntity_17 (Other)" .
+
+:PlaceholderEntity_18_Document rdf:type :Document ;
+    rdfs:label "PlaceholderEntity_18 (Document)" .
+
+:PlaceholderEntity_19_Organization rdf:type :Organization ;
+    rdfs:label "PlaceholderEntity_19 (Organization)" .
+
+:PlaceholderEntity_20_Asset rdf:type :Asset ;
+    rdfs:label "PlaceholderEntity_20 (Asset)" .
+
+:PlaceholderEntity_21_Asset rdf:type :Asset ;
+    rdfs:label "PlaceholderEntity_21 (Asset)" .
+
+:PlaceholderEntity_22_Location rdf:type :Location ;
+    rdfs:label "PlaceholderEntity_22 (Location)" .
+
+:PlaceholderEntity_23_Asset rdf:type :Asset ;
+    rdfs:label "PlaceholderEntity_23 (Asset)" .
+
+:PlaceholderEntity_24_Organization rdf:type :Organization ;
+    rdfs:label "PlaceholderEntity_24 (Organization)" .
+
+:PlaceholderEntity_25_Other rdf:type :Other ;
+    rdfs:label "PlaceholderEntity_25 (Other)" .
+
+:PlaceholderEntity_26_Location rdf:type :Location ;
+    rdfs:label "PlaceholderEntity_26 (Location)" .
+
+:PlaceholderEntity_27_Document rdf:type :Document ;
+    rdfs:label "PlaceholderEntity_27 (Document)" .
+
+:PlaceholderEntity_28_Document rdf:type :Document ;
+    rdfs:label "PlaceholderEntity_28 (Document)" .
+
+:PlaceholderEntity_29_Person rdf:type :Person ;
+    rdfs:label "PlaceholderEntity_29 (Person)" .
+
+:PlaceholderEntity_30_Location rdf:type :Location ;
+    rdfs:label "PlaceholderEntity_30 (Location)" .
+
+:PlaceholderEntity_31_Other rdf:type :Other ;
+    rdfs:label "PlaceholderEntity_31 (Other)" .
+
+:PlaceholderEntity_32_Asset rdf:type :Asset ;
+    rdfs:label "PlaceholderEntity_32 (Asset)" .
+
+:PlaceholderEntity_33_Location rdf:type :Location ;
+    rdfs:label "PlaceholderEntity_33 (Location)" .
+
+:PlaceholderEntity_34_Other rdf:type :Other ;
+    rdfs:label "PlaceholderEntity_34 (Other)" .
+
+:PlaceholderEntity_35_Other rdf:type :Other ;
+    rdfs:label "PlaceholderEntity_35 (Other)" .
+
+:PlaceholderEntity_36_Organization rdf:type :Organization ;
+    rdfs:label "PlaceholderEntity_36 (Organization)" .
+
+:PlaceholderEntity_37_Location rdf:type :Location ;
+    rdfs:label "PlaceholderEntity_37 (Location)" .
+
+:PlaceholderEntity_38_Asset rdf:type :Asset ;
+    rdfs:label "PlaceholderEntity_38 (Asset)" .
+
+:PlaceholderEntity_39_Asset rdf:type :Asset ;
+    rdfs:label "PlaceholderEntity_39 (Asset)" .
+
+:PlaceholderEntity_40_Other rdf:type :Other ;
+    rdfs:label "PlaceholderEntity_40 (Other)" .
+
+:PlaceholderEntity_41_Document rdf:type :Document ;
+    rdfs:label "PlaceholderEntity_41 (Document)" .
+
+:PlaceholderEntity_42_Organization rdf:type :Organization ;
+    rdfs:label "PlaceholderEntity_42 (Organization)" .
+
+:PlaceholderEntity_43_Asset rdf:type :Asset ;
+    rdfs:label "PlaceholderEntity_43 (Asset)" .
+
+:PlaceholderEntity_44_Other rdf:type :Other ;
+    rdfs:label "PlaceholderEntity_44 (Other)" .
+
+:PlaceholderEntity_45_Asset rdf:type :Asset ;
+    rdfs:label "PlaceholderEntity_45 (Asset)" .
+
+:PlaceholderEntity_46_Person rdf:type :Person ;
+    rdfs:label "PlaceholderEntity_46 (Person)" .
+
+:PlaceholderEntity_47_Document rdf:type :Document ;
+    rdfs:label "PlaceholderEntity_47 (Document)" .
+
+:PlaceholderEntity_48_Document rdf:type :Document ;
+    rdfs:label "PlaceholderEntity_48 (Document)" .
+
+:PlaceholderEntity_49_Document rdf:type :Document ;
+    rdfs:label "PlaceholderEntity_49 (Document)" .
+
+:PlaceholderEntity_50_Other rdf:type :Other ;
+    rdfs:label "PlaceholderEntity_50 (Other)" .
+
+:PlaceholderEntity_51_Organization rdf:type :Organization ;
+    rdfs:label "PlaceholderEntity_51 (Organization)" .
+
+:PlaceholderEntity_52_Asset rdf:type :Asset ;
+    rdfs:label "PlaceholderEntity_52 (Asset)" .
+
+:PlaceholderEntity_53_Organization rdf:type :Organization ;
+    rdfs:label "PlaceholderEntity_53 (Organization)" .
+
+:PlaceholderEntity_54_Other rdf:type :Other ;
+    rdfs:label "PlaceholderEntity_54 (Other)" .
+
+:PlaceholderEntity_55_Other rdf:type :Other ;
+    rdfs:label "PlaceholderEntity_55 (Other)" .
+
+:PlaceholderEntity_56_Asset rdf:type :Asset ;
+    rdfs:label "PlaceholderEntity_56 (Asset)" .
+
+:PlaceholderEntity_57_Document rdf:type :Document ;
+    rdfs:label "PlaceholderEntity_57 (Document)" .
+
+:PlaceholderEntity_58_Document rdf:type :Document ;
+    rdfs:label "PlaceholderEntity_58 (Document)" .
+
+:PlaceholderEntity_59_Other rdf:type :Other ;
+    rdfs:label "PlaceholderEntity_59 (Other)" .
+
+:PlaceholderEntity_60_Asset rdf:type :Asset ;
+    rdfs:label "PlaceholderEntity_60 (Asset)" .
+
+:PlaceholderEntity_61_Organization rdf:type :Organization ;
+    rdfs:label "PlaceholderEntity_61 (Organization)" .
+
+:PlaceholderEntity_62_Asset rdf:type :Asset ;
+    rdfs:label "PlaceholderEntity_62 (Asset)" .
+
+:PlaceholderEntity_63_Location rdf:type :Location ;
+    rdfs:label "PlaceholderEntity_63 (Location)" .
+
+:PlaceholderEntity_64_Organization rdf:type :Organization ;
+    rdfs:label "PlaceholderEntity_64 (Organization)" .
+
+:PlaceholderEntity_65_Location rdf:type :Location ;
+    rdfs:label "PlaceholderEntity_65 (Location)" .
+
+:PlaceholderEntity_66_Organization rdf:type :Organization ;
+    rdfs:label "PlaceholderEntity_66 (Organization)" .
+
+:PlaceholderEntity_67_Document rdf:type :Document ;
+    rdfs:label "PlaceholderEntity_67 (Document)" .
+
+:PlaceholderEntity_68_Other rdf:type :Other ;
+    rdfs:label "PlaceholderEntity_68 (Other)" .
+
+:PlaceholderEntity_69_Location rdf:type :Location ;
+    rdfs:label "PlaceholderEntity_69 (Location)" .
+
+:PlaceholderEntity_70_Asset rdf:type :Asset ;
+    rdfs:label "PlaceholderEntity_70 (Asset)" .
+
+:PlaceholderEntity_71_Location rdf:type :Location ;
+    rdfs:label "PlaceholderEntity_71 (Location)" .
+
+:PlaceholderEntity_72_Person rdf:type :Person ;
+    rdfs:label "PlaceholderEntity_72 (Person)" .
+
+:PlaceholderEntity_73_Document rdf:type :Document ;
+    rdfs:label "PlaceholderEntity_73 (Document)" .
+
+:PlaceholderEntity_74_Organization rdf:type :Organization ;
+    rdfs:label "PlaceholderEntity_74 (Organization)" .
+
+:PlaceholderEntity_75_Asset rdf:type :Asset ;
+    rdfs:label "PlaceholderEntity_75 (Asset)" .
+
+:PlaceholderEntity_76_Organization rdf:type :Organization ;
+    rdfs:label "PlaceholderEntity_76 (Organization)" .
+
+:PlaceholderEntity_77_Asset rdf:type :Asset ;
+    rdfs:label "PlaceholderEntity_77 (Asset)" .
+
+:PlaceholderEntity_78_Person rdf:type :Person ;
+    rdfs:label "PlaceholderEntity_78 (Person)" .
+
+:PlaceholderEntity_79_Person rdf:type :Person ;
+    rdfs:label "PlaceholderEntity_79 (Person)" .
+
+:PlaceholderEntity_80_Asset rdf:type :Asset ;
+    rdfs:label "PlaceholderEntity_80 (Asset)" .
+
+:PlaceholderEntity_81_Document rdf:type :Document ;
+    rdfs:label "PlaceholderEntity_81 (Document)" .
+
+:PlaceholderEntity_82_Person rdf:type :Person ;
+    rdfs:label "PlaceholderEntity_82 (Person)" .
+
+:PlaceholderEntity_83_Asset rdf:type :Asset ;
+    rdfs:label "PlaceholderEntity_83 (Asset)" .
+
+:PlaceholderEntity_84_Location rdf:type :Location ;
+    rdfs:label "PlaceholderEntity_84 (Location)" .
+
+:PlaceholderEntity_85_Person rdf:type :Person ;
+    rdfs:label "PlaceholderEntity_85 (Person)" .
+
+:PlaceholderEntity_86_Location rdf:type :Location ;
+    rdfs:label "PlaceholderEntity_86 (Location)" .
+
+:PlaceholderEntity_87_Document rdf:type :Document ;
+    rdfs:label "PlaceholderEntity_87 (Document)" .
+
+:PlaceholderEntity_88_Location rdf:type :Location ;
+    rdfs:label "PlaceholderEntity_88 (Location)" .
+
+:PlaceholderEntity_89_Other rdf:type :Other ;
+    rdfs:label "PlaceholderEntity_89 (Other)" .
+
+:PlaceholderEntity_90_Location rdf:type :Location ;
+    rdfs:label "PlaceholderEntity_90 (Location)" .
+
+:PlaceholderEntity_91_Organization rdf:type :Organization ;
+    rdfs:label "PlaceholderEntity_91 (Organization)" .
+
+:PlaceholderEntity_92_Organization rdf:type :Organization ;
+    rdfs:label "PlaceholderEntity_92 (Organization)" .
+
+:PlaceholderEntity_93_Location rdf:type :Location ;
+    rdfs:label "PlaceholderEntity_93 (Location)" .
+
+:PlaceholderEntity_94_Other rdf:type :Other ;
+    rdfs:label "PlaceholderEntity_94 (Other)" .
+
+:PlaceholderEntity_95_Organization rdf:type :Organization ;
+    rdfs:label "PlaceholderEntity_95 (Organization)" .
+
+:PlaceholderEntity_96_Other rdf:type :Other ;
+    rdfs:label "PlaceholderEntity_96 (Other)" .
+
+:PlaceholderEntity_97_Organization rdf:type :Organization ;
+    rdfs:label "PlaceholderEntity_97 (Organization)" .
+
+:PlaceholderEntity_98_Person rdf:type :Person ;
+    rdfs:label "PlaceholderEntity_98 (Person)" .
+
+:PlaceholderEntity_99_Document rdf:type :Document ;
+    rdfs:label "PlaceholderEntity_99 (Document)" .
+
+:PlaceholderEntity_100_Person rdf:type :Person ;
+    rdfs:label "PlaceholderEntity_100 (Person)" .
+
+:PlaceholderEntity_101_Other rdf:type :Other ;
+    rdfs:label "PlaceholderEntity_101 (Other)" .
+
+:PlaceholderEntity_102_Location rdf:type :Location ;
+    rdfs:label "PlaceholderEntity_102 (Location)" .
+
+:PlaceholderEntity_103_Location rdf:type :Location ;
+    rdfs:label "PlaceholderEntity_103 (Location)" .
+
+:PlaceholderEntity_104_Location rdf:type :Location ;
+    rdfs:label "PlaceholderEntity_104 (Location)" .
+
+:PlaceholderEntity_105_Asset rdf:type :Asset ;
+    rdfs:label "PlaceholderEntity_105 (Asset)" .
+
+:PlaceholderEntity_106_Other rdf:type :Other ;
+    rdfs:label "PlaceholderEntity_106 (Other)" .
+
+:PlaceholderEntity_107_Location rdf:type :Location ;
+    rdfs:label "PlaceholderEntity_107 (Location)" .
+
+:PlaceholderEntity_108_Organization rdf:type :Organization ;
+    rdfs:label "PlaceholderEntity_108 (Organization)" .
+
+:PlaceholderEntity_109_Document rdf:type :Document ;
+    rdfs:label "PlaceholderEntity_109 (Document)" .
+
+:PlaceholderEntity_110_Organization rdf:type :Organization ;
+    rdfs:label "PlaceholderEntity_110 (Organization)" .
+
+:PlaceholderEntity_111_Location rdf:type :Location ;
+    rdfs:label "PlaceholderEntity_111 (Location)" .
+
+:PlaceholderEntity_112_Asset rdf:type :Asset ;
+    rdfs:label "PlaceholderEntity_112 (Asset)" .
+
+:PlaceholderEntity_113_Document rdf:type :Document ;
+    rdfs:label "PlaceholderEntity_113 (Document)" .
+
+:PlaceholderEntity_114_Location rdf:type :Location ;
+    rdfs:label "PlaceholderEntity_114 (Location)" .
+
+:PlaceholderEntity_115_Location rdf:type :Location ;
+    rdfs:label "PlaceholderEntity_115 (Location)" .
+
+:PlaceholderEntity_116_Location rdf:type :Location ;
+    rdfs:label "PlaceholderEntity_116 (Location)" .
+
+:PlaceholderEntity_117_Asset rdf:type :Asset ;
+    rdfs:label "PlaceholderEntity_117 (Asset)" .
+
+:PlaceholderEntity_118_Location rdf:type :Location ;
+    rdfs:label "PlaceholderEntity_118 (Location)" .
+
+:PlaceholderEntity_119_Person rdf:type :Person ;
+    rdfs:label "PlaceholderEntity_119 (Person)" .
+
+:PlaceholderEntity_120_Location rdf:type :Location ;
+    rdfs:label "PlaceholderEntity_120 (Location)" .
+
+:PlaceholderEntity_121_Person rdf:type :Person ;
+    rdfs:label "PlaceholderEntity_121 (Person)" .
+
+:PlaceholderEntity_122_Other rdf:type :Other ;
+    rdfs:label "PlaceholderEntity_122 (Other)" .
+
+:PlaceholderEntity_123_Person rdf:type :Person ;
+    rdfs:label "PlaceholderEntity_123 (Person)" .
+
+:PlaceholderEntity_124_Other rdf:type :Other ;
+    rdfs:label "PlaceholderEntity_124 (Other)" .
+
+:PlaceholderEntity_125_Document rdf:type :Document ;
+    rdfs:label "PlaceholderEntity_125 (Document)" .
+
+:PlaceholderEntity_126_Asset rdf:type :Asset ;
+    rdfs:label "PlaceholderEntity_126 (Asset)" .
+
+:PlaceholderEntity_127_Asset rdf:type :Asset ;
+    rdfs:label "PlaceholderEntity_127 (Asset)" .
+
+:PlaceholderEntity_128_Location rdf:type :Location ;
+    rdfs:label "PlaceholderEntity_128 (Location)" .
+
+:PlaceholderEntity_129_Location rdf:type :Location ;
+    rdfs:label "PlaceholderEntity_129 (Location)" .
+
+:PlaceholderEntity_130_Person rdf:type :Person ;
+    rdfs:label "PlaceholderEntity_130 (Person)" .
+
+:PlaceholderEntity_131_Asset rdf:type :Asset ;
+    rdfs:label "PlaceholderEntity_131 (Asset)" .
+
+:PlaceholderEntity_132_Other rdf:type :Other ;
+    rdfs:label "PlaceholderEntity_132 (Other)" .
+
+:PlaceholderEntity_133_Asset rdf:type :Asset ;
+    rdfs:label "PlaceholderEntity_133 (Asset)" .
+
+:PlaceholderEntity_134_Location rdf:type :Location ;
+    rdfs:label "PlaceholderEntity_134 (Location)" .
+
+:PlaceholderEntity_135_Asset rdf:type :Asset ;
+    rdfs:label "PlaceholderEntity_135 (Asset)" .
+
+:PlaceholderEntity_136_Other rdf:type :Other ;
+    rdfs:label "PlaceholderEntity_136 (Other)" .
+
+:PlaceholderEntity_137_Asset rdf:type :Asset ;
+    rdfs:label "PlaceholderEntity_137 (Asset)" .
+
+:PlaceholderEntity_138_Person rdf:type :Person ;
+    rdfs:label "PlaceholderEntity_138 (Person)" .
+
+:PlaceholderEntity_139_Organization rdf:type :Organization ;
+    rdfs:label "PlaceholderEntity_139 (Organization)" .
+
+:PlaceholderEntity_140_Person rdf:type :Person ;
+    rdfs:label "PlaceholderEntity_140 (Person)" .
+
+:PlaceholderEntity_141_Document rdf:type :Document ;
+    rdfs:label "PlaceholderEntity_141 (Document)" .
+
+:PlaceholderEntity_142_Asset rdf:type :Asset ;
+    rdfs:label "PlaceholderEntity_142 (Asset)" .
+
+:PlaceholderEntity_143_Asset rdf:type :Asset ;
+    rdfs:label "PlaceholderEntity_143 (Asset)" .
+
+:PlaceholderEntity_144_Person rdf:type :Person ;
+    rdfs:label "PlaceholderEntity_144 (Person)" .
+
+:PlaceholderEntity_145_Location rdf:type :Location ;
+    rdfs:label "PlaceholderEntity_145 (Location)" .
+
+:PlaceholderEntity_146_Location rdf:type :Location ;
+    rdfs:label "PlaceholderEntity_146 (Location)" .
+
+:PlaceholderEntity_147_Asset rdf:type :Asset ;
+    rdfs:label "PlaceholderEntity_147 (Asset)" .
+
+:PlaceholderEntity_148_Location rdf:type :Location ;
+    rdfs:label "PlaceholderEntity_148 (Location)" .
+
+:PlaceholderEntity_149_Asset rdf:type :Asset ;
+    rdfs:label "PlaceholderEntity_149 (Asset)" .
+
+:PlaceholderEntity_150_Asset rdf:type :Asset ;
+    rdfs:label "PlaceholderEntity_150 (Asset)" .
+
+:PlaceholderEntity_151_Person rdf:type :Person ;
+    rdfs:label "PlaceholderEntity_151 (Person)" .
+
+:PlaceholderEntity_152_Person rdf:type :Person ;
+    rdfs:label "PlaceholderEntity_152 (Person)" .
+
+:PlaceholderEntity_153_Organization rdf:type :Organization ;
+    rdfs:label "PlaceholderEntity_153 (Organization)" .
+
+:PlaceholderEntity_154_Organization rdf:type :Organization ;
+    rdfs:label "PlaceholderEntity_154 (Organization)" .
+
+:Military_owned_enterprises :allegedly_used :corrupt_land_deals .
+:Benazir_Income_Support_Programme_BISP :were_accused_of :illegal_asset_accumulation .
+:Customs_officials :were_criticised_for :money_laundering_via_offshore_companies .
+:Bahria_Foundation :were_linked_to :nepotistic_appointments .
+:Rental_Power_Project_contractors :were_convicted_of :underpricing_of_state_assets .
+:Pakistan_Muslim_League_Nawaz :oversaw_misappropriation_of :evading_taxes .
+:Transparency_International :investigated_for :institutional_capture .
+:Pakistan_Army :were_convicted_of :illicit_wealth_accumulation_abroad .
+:Judiciary :allegedly_used :abuse_of_state_gifts .
+:Auditor_General_of_Pakistan_AGP :was_sentenced_for :selective_application_of_law .
+:Judiciary :was_charged_with :underpricing_of_state_assets .
+:Military_owned_enterprises :were_accused_of_facilitating :abuse_of_state_gifts .
+:Media_owners :was_charged_with :money_laundering_via_offshore_companies .
+:Punjab_bureaucracy :was_charged_with :underreporting_of_assets .
+:Auditor_General_of_Pakistan_AGP :were_found_responsible_for :abuse_of_state_gifts .
+:Political_parties_elite :were_convicted_of :evading_taxes .
+:Military_owned_enterprises :investigated_for :underpricing_of_state_assets .
+:Pakistan_Muslim_League_Nawaz :faced_allegations_of :evading_taxes .
+:Civil_service_elites :were_alleged_to_have_laundered :money_laundering_via_offshore_companies .
+:Asif_Ali_Zardari :were_alleged_to_have_laundered :rigging_of_contracts .
+:Bahria_Foundation :oversaw_misappropriation_of :illicit_wealth_accumulation_abroad .
+:Pakistan_Tehreek_e_Insaf_leaders :faced_allegations_of :selective_application_of_law .
+:Pakistan_Army :were_linked_to :underpricing_of_state_assets .
+:Real_estate_developers :oversaw_misappropriation_of :institutional_capture .
+:Political_parties_elite :were_linked_to :bribery_and_kickbacks .
+:Imran_Khan :was_sentenced_for :illegal_asset_accumulation .
+:Fauji_Foundation :were_criticised_for :obstruction_of_anti_corruption_probes .
+:Judiciary :were_accused_of_facilitating :selective_application_of_law .
+:Rental_Power_Project_contractors :was_implicated_in :illegal_asset_accumulation .
+:Auditor_General_of_Pakistan_AGP :were_alleged_to_have_laundered :illegal_asset_accumulation .
+:Fauji_Foundation :were_found_responsible_for :corrupt_land_deals .
+:International_Consortium_of_Investigative_Journalists_ICIJ :investigated_for :nepotistic_appointments .
+:Military_owned_enterprises :reported_embezzling :nepotistic_appointments .
+:Pakistan_Army :were_fined_for :preferential_contracts_to_cronies .
+:Tycoon_Malik_Riaz :was_implicated_in :obstruction_of_anti_corruption_probes .
+:Nawaz_Sharif :allegedly_used :abuse_of_state_gifts .
+:Asif_Ali_Zardari :were_linked_to :ghost_employees_payroll_fraud .
+:Real_estate_developers :were_suspected_of :misuse_of_public_funds .
+:Pakistan_Army :were_accused_of :manipulation_of_privatization_deals .
+:Auditor_General_of_Pakistan_AGP :were_reported_to_have_benefited_from :obstruction_of_anti_corruption_probes .
+:Rental_Power_Project_contractors :were_convicted_of :diversion_of_aid_funds .
+:Military_owned_enterprises :were_fined_for :selective_application_of_law .
+:National_Accountability_Bureau_NAB :were_linked_to :underreporting_of_assets .
+:Nawaz_Sharif :oversaw_misappropriation_of :underpricing_of_state_assets .
+:Benazir_Income_Support_Programme_BISP :was_implicated_in :misuse_of_public_funds .
+:Imran_Khan :was_sentenced_for :illicit_wealth_accumulation_abroad .
+:Benazir_Income_Support_Programme_BISP :were_indicted_for :manipulation_of_privatization_deals .
+:Pakistan_Army :oversaw_misappropriation_of :ghost_employees_payroll_fraud .
+:Transparency_International :were_suspected_of :institutional_capture .
+:National_Accountability_Bureau_NAB :were_criticised_for :abuse_of_state_gifts .
+:Pakistan_Muslim_League_Nawaz :was_sentenced_for :illegal_asset_accumulation .
+:Real_estate_developers :were_alleged_to_have_laundered :illegal_asset_accumulation .
+:Bahria_Foundation :were_involved_in :selective_application_of_law .
+:Fauji_Foundation :were_indicted_for :selective_application_of_law .
+:Imran_Khan :were_found_responsible_for :underpricing_of_state_assets .
+:Military_owned_enterprises :were_involved_in :corrupt_land_deals .
+:Benazir_Income_Support_Programme_BISP :investigated_for :institutional_capture .
+:Bahria_Foundation :faced_allegations_of :money_laundering_via_offshore_companies .
+:Nawaz_Sharif :faced_allegations_of :evading_taxes .
+:Supreme_Court_of_Pakistan :were_involved_in :manipulation_of_privatization_deals .
+:Punjab_bureaucracy :were_convicted_of :money_laundering_via_offshore_companies .
+:Rental_Power_Project_contractors :was_sentenced_for :illicit_wealth_accumulation_abroad .
+:Customs_officials :were_suspected_of :nepotistic_appointments .
+:Asif_Ali_Zardari :were_reported_to_have_benefited_from :misuse_of_public_funds .
+:Tax_officials :was_charged_with :underreporting_of_assets .
+:Customs_officials :were_linked_to :ghost_employees_payroll_fraud .
+:Tax_officials :was_charged_with :institutional_capture .
+:Tycoon_Malik_Riaz :were_alleged_to_have_laundered :evading_taxes .
+:Media_owners :were_alleged_to_have_laundered :underreporting_of_assets .
+:Pakistan_Army :reported_embezzling :selective_application_of_law .
+:Imran_Khan :was_implicated_in :selective_application_of_law .
+:National_Accountability_Bureau_NAB :was_charged_with :underpricing_of_state_assets .
+:Auditor_General_of_Pakistan_AGP :were_accused_of :abuse_of_state_gifts .
+:Political_parties_elite :reported_embezzling :preferential_contracts_to_cronies .
+:Rental_Power_Project_contractors :reported_embezzling :obstruction_of_anti_corruption_probes .
+:Civil_service_elites :were_involved_in :diversion_of_aid_funds .
+:Auditor_General_of_Pakistan_AGP :allegedly_used :illegal_asset_accumulation .
+:Auditor_General_of_Pakistan_AGP :reported_embezzling :obstruction_of_anti_corruption_probes .
+:Federal_ministers :were_convicted_of :evading_taxes .
+:Auditor_General_of_Pakistan_AGP :was_sentenced_for :misuse_of_public_funds .
+:Auditor_General_of_Pakistan_AGP :was_sentenced_for :corrupt_land_deals .
+:Pakistan_Army :were_indicted_for :preferential_contracts_to_cronies .
+:Media_owners :were_criticised_for :underpricing_of_state_assets .
+:Imran_Khan :were_accused_of :underpricing_of_state_assets .
+:Political_parties_elite :oversaw_misappropriation_of :underpricing_of_state_assets .
+:Pakistan_Army :was_sentenced_for :diversion_of_aid_funds .
+:Asif_Ali_Zardari :were_fined_for :manipulation_of_procurement_tenders .
+:National_Accountability_Bureau_NAB :were_fined_for :underpricing_of_state_assets .
+:Real_estate_developers :were_accused_of :underreporting_of_assets .
+:Transparency_International :investigated_for :institutional_capture .
+:Real_estate_developers :were_alleged_to_have_laundered :institutional_capture .
+:Fauji_Foundation :allegedly_used :rigging_of_contracts .
+:Pakistan_Tehreek_e_Insaf_leaders :were_linked_to :manipulation_of_procurement_tenders .
+:Punjab_bureaucracy :were_linked_to :underreporting_of_assets .
+:Bahria_Foundation :faced_allegations_of :illicit_wealth_accumulation_abroad .
+:Imran_Khan :were_indicted_for :abuse_of_state_gifts .
+:Civil_service_elites :were_involved_in :illicit_wealth_accumulation_abroad .
+:Auditor_General_of_Pakistan_AGP :investigated_for :ghost_employees_payroll_fraud .
+:National_Accountability_Bureau_NAB :were_accused_of_facilitating :institutional_capture .
+:Transparency_International :were_alleged_to_have_laundered :institutional_capture .
+:National_Accountability_Bureau_NAB :faced_allegations_of :ghost_employees_payroll_fraud .
+:Asif_Ali_Zardari :were_criticised_for :corrupt_land_deals .
+:Rental_Power_Project_contractors :were_convicted_of :abuse_of_state_gifts .
+:Civil_service_elites :were_alleged_to_have_laundered :obstruction_of_anti_corruption_probes .
+:National_Accountability_Bureau_NAB :reported_embezzling :nepotistic_appointments .
+:Supreme_Court_of_Pakistan :were_alleged_to_have_laundered :rigging_of_contracts .
+:Pakistan_Army :were_convicted_of :institutional_capture .
+:Real_estate_developers :investigated_for :obstruction_of_anti_corruption_probes .
+:Judiciary :were_involved_in :corrupt_land_deals .
+:Bahria_Foundation :were_criticised_for :ghost_employees_payroll_fraud .
+:Federal_ministers :were_found_responsible_for :selective_application_of_law .
+:Bahria_Foundation :were_reported_to_have_benefited_from :manipulation_of_privatization_deals .
+:Imran_Khan :reported_embezzling :nepotistic_appointments .
+:Imran_Khan :were_linked_to :diversion_of_aid_funds .
+:Bahria_Foundation :were_accused_of :corrupt_land_deals .
+:Pakistan_Tehreek_e_Insaf_leaders :were_accused_of_facilitating :misuse_of_public_funds .
+:Military_owned_enterprises :oversaw_misappropriation_of :manipulation_of_procurement_tenders .
+:Judiciary :were_linked_to :bribery_and_kickbacks .
+:International_Consortium_of_Investigative_Journalists_ICIJ :allegedly_used :institutional_capture .
+:Transparency_International :were_reported_to_have_benefited_from :selective_application_of_law .
+:Benazir_Income_Support_Programme_BISP :allegedly_used :selective_application_of_law .
+:Pakistan_Muslim_League_Nawaz :were_reported_to_have_benefited_from :underpricing_of_state_assets .
+:International_Consortium_of_Investigative_Journalists_ICIJ :were_found_responsible_for :obstruction_of_anti_corruption_probes .
+:Rental_Power_Project_contractors :were_found_responsible_for :preferential_contracts_to_cronies .
+:Auditor_General_of_Pakistan_AGP :were_linked_to :evading_taxes .
+:Military_owned_enterprises :were_linked_to :evading_taxes .
+:Media_owners :reported_embezzling :underreporting_of_assets .
+:Federal_ministers :were_involved_in :misuse_of_public_funds .
+:Benazir_Income_Support_Programme_BISP :faced_allegations_of :bribery_and_kickbacks .
+:Supreme_Court_of_Pakistan :were_criticised_for :illicit_wealth_accumulation_abroad .
+:Supreme_Court_of_Pakistan :was_sentenced_for :manipulation_of_procurement_tenders .
+:International_Consortium_of_Investigative_Journalists_ICIJ :oversaw_misappropriation_of :corrupt_land_deals .
+:Pakistan_Tehreek_e_Insaf_leaders :was_implicated_in :abuse_of_state_gifts .
+:Judiciary :were_criticised_for :underpricing_of_state_assets .
+:Tax_officials :were_linked_to :manipulation_of_privatization_deals .
+:Supreme_Court_of_Pakistan :were_suspected_of :corrupt_land_deals .
+:Civil_service_elites :faced_allegations_of :preferential_contracts_to_cronies .
+:Tax_officials :were_involved_in :corrupt_land_deals .
+:Customs_officials :was_implicated_in :misuse_of_public_funds .
+:Pakistan_Muslim_League_Nawaz :investigated_for :money_laundering_via_offshore_companies .
+:Federal_ministers :were_convicted_of :selective_application_of_law .
+:International_Consortium_of_Investigative_Journalists_ICIJ :faced_allegations_of :evading_taxes .
+:Imran_Khan :were_suspected_of :corrupt_land_deals .
+:Political_parties_elite :were_linked_to :misuse_of_public_funds .
+:Nawaz_Sharif :were_linked_to :manipulation_of_procurement_tenders .
+:Pakistan_Army :were_linked_to :bribery_and_kickbacks .
+:National_Accountability_Bureau_NAB :oversaw_misappropriation_of :manipulation_of_procurement_tenders .
+:Auditor_General_of_Pakistan_AGP :were_fined_for :preferential_contracts_to_cronies .
+:Real_estate_developers :allegedly_used :preferential_contracts_to_cronies .
+:Customs_officials :was_implicated_in :diversion_of_aid_funds .
+:Judiciary :faced_allegations_of :manipulation_of_procurement_tenders .
+:Media_owners :were_linked_to :illegal_asset_accumulation .
+:Civil_service_elites :were_accused_of_facilitating :illegal_asset_accumulation .
+:Asif_Ali_Zardari :were_fined_for :underpricing_of_state_assets .
+:Political_parties_elite :was_charged_with :nepotistic_appointments .
+:Supreme_Court_of_Pakistan :were_suspected_of :illegal_asset_accumulation .
+:Military_owned_enterprises :were_found_responsible_for :bribery_and_kickbacks .
+:Real_estate_developers :were_reported_to_have_benefited_from :evading_taxes .
+:Rental_Power_Project_contractors :were_suspected_of :selective_application_of_law .
+:Real_estate_developers :oversaw_misappropriation_of :evading_taxes .
+:Benazir_Income_Support_Programme_BISP :was_charged_with :evading_taxes .
+:International_Consortium_of_Investigative_Journalists_ICIJ :were_found_responsible_for :ghost_employees_payroll_fraud .
+:Judiciary :were_alleged_to_have_laundered :corrupt_land_deals .
+:Federal_ministers :investigated_for :manipulation_of_privatization_deals .
+:Transparency_International :were_indicted_for :illicit_wealth_accumulation_abroad .
+:Media_owners :were_indicted_for :underpricing_of_state_assets .
+:Bahria_Foundation :was_charged_with :underreporting_of_assets .
+:Rental_Power_Project_contractors :were_linked_to :manipulation_of_privatization_deals .
+:Transparency_International :was_implicated_in :misuse_of_public_funds .
+:Judiciary :were_linked_to :diversion_of_aid_funds .
+:Pakistan_Tehreek_e_Insaf_leaders :were_involved_in :nepotistic_appointments .
+:Real_estate_developers :were_involved_in :illicit_wealth_accumulation_abroad .
+:Pakistan_Muslim_League_Nawaz :were_indicted_for :diversion_of_aid_funds .
+:National_Accountability_Bureau_NAB :were_convicted_of :illicit_wealth_accumulation_abroad .
+:Rental_Power_Project_contractors :investigated_for :manipulation_of_procurement_tenders .
+:Pakistan_Tehreek_e_Insaf_leaders :were_indicted_for :ghost_employees_payroll_fraud .
+:Punjab_bureaucracy :allegedly_used :manipulation_of_procurement_tenders .
+:Political_parties_elite :investigated_for :diversion_of_aid_funds .
+:Rental_Power_Project_contractors :were_accused_of :evading_taxes .
+:Rental_Power_Project_contractors :reported_embezzling :bribery_and_kickbacks .
+:Nawaz_Sharif :oversaw_misappropriation_of :diversion_of_aid_funds .
+:Pakistan_Muslim_League_Nawaz :were_alleged_to_have_laundered :preferential_contracts_to_cronies .
+:Pakistan_Tehreek_e_Insaf_leaders :allegedly_used :misuse_of_public_funds .
+:Imran_Khan :oversaw_misappropriation_of :money_laundering_via_offshore_companies .
+:Transparency_International :oversaw_misappropriation_of :diversion_of_aid_funds .
+:National_Accountability_Bureau_NAB :were_involved_in :institutional_capture .
+:Transparency_International :were_accused_of_facilitating :underreporting_of_assets .
+:Pakistan_Muslim_League_Nawaz :were_found_responsible_for :diversion_of_aid_funds .
+:Punjab_bureaucracy :oversaw_misappropriation_of :obstruction_of_anti_corruption_probes .
+:Real_estate_developers :allegedly_used :manipulation_of_procurement_tenders .
+:Civil_service_elites :was_charged_with :preferential_contracts_to_cronies .
+:Rental_Power_Project_contractors :was_charged_with :preferential_contracts_to_cronies .
+:Pakistan_Muslim_League_Nawaz :were_accused_of_facilitating :manipulation_of_privatization_deals .
+:Benazir_Income_Support_Programme_BISP :reported_embezzling :diversion_of_aid_funds .
+:Civil_service_elites :were_linked_to :evading_taxes .
+:Transparency_International :were_convicted_of :institutional_capture .
+:Benazir_Income_Support_Programme_BISP :were_accused_of :evading_taxes .
+:Asif_Ali_Zardari :investigated_for :diversion_of_aid_funds .
+:Customs_officials :reported_embezzling :selective_application_of_law .
+:Media_owners :reported_embezzling :rigging_of_contracts .

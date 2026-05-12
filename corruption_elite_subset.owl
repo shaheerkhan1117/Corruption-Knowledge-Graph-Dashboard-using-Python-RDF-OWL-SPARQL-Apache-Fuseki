@@ -1,0 +1,1107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF
+   xmlns="http://example.org/corruption_elite_pakistan_subset#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_25_Other">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Other"/>
+    <rdfs:label>PlaceholderEntity_25 (Other)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#corrupt_land_deals">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Asset"/>
+    <rdfs:label>corrupt land deals</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#Civil_service_elites">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Other"/>
+    <rdfs:label>Civil service elites</rdfs:label>
+    <were_alleged_to_have_laundered rdf:resource="http://example.org/corruption_elite_pakistan_subset#money_laundering_via_offshore_companies"/>
+    <were_alleged_to_have_laundered rdf:resource="http://example.org/corruption_elite_pakistan_subset#obstruction_of_anti_corruption_probes"/>
+    <were_involved_in rdf:resource="http://example.org/corruption_elite_pakistan_subset#diversion_of_aid_funds"/>
+    <were_involved_in rdf:resource="http://example.org/corruption_elite_pakistan_subset#illicit_wealth_accumulation_abroad"/>
+    <faced_allegations_of rdf:resource="http://example.org/corruption_elite_pakistan_subset#preferential_contracts_to_cronies"/>
+    <were_accused_of_facilitating rdf:resource="http://example.org/corruption_elite_pakistan_subset#illegal_asset_accumulation"/>
+    <was_charged_with rdf:resource="http://example.org/corruption_elite_pakistan_subset#preferential_contracts_to_cronies"/>
+    <were_linked_to rdf:resource="http://example.org/corruption_elite_pakistan_subset#evading_taxes"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_133_Asset">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Asset"/>
+    <rdfs:label>PlaceholderEntity_133 (Asset)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#oversaw_misappropriation_of">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>oversaw misappropriation of</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_150_Asset">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Asset"/>
+    <rdfs:label>PlaceholderEntity_150 (Asset)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_129_Location">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Location"/>
+    <rdfs:label>PlaceholderEntity_129 (Location)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#Military_owned_enterprises">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Other"/>
+    <rdfs:label>Military-owned enterprises</rdfs:label>
+    <allegedly_used rdf:resource="http://example.org/corruption_elite_pakistan_subset#corrupt_land_deals"/>
+    <were_accused_of_facilitating rdf:resource="http://example.org/corruption_elite_pakistan_subset#abuse_of_state_gifts"/>
+    <investigated_for rdf:resource="http://example.org/corruption_elite_pakistan_subset#underpricing_of_state_assets"/>
+    <reported_embezzling rdf:resource="http://example.org/corruption_elite_pakistan_subset#nepotistic_appointments"/>
+    <were_fined_for rdf:resource="http://example.org/corruption_elite_pakistan_subset#selective_application_of_law"/>
+    <were_involved_in rdf:resource="http://example.org/corruption_elite_pakistan_subset#corrupt_land_deals"/>
+    <oversaw_misappropriation_of rdf:resource="http://example.org/corruption_elite_pakistan_subset#manipulation_of_procurement_tenders"/>
+    <were_linked_to rdf:resource="http://example.org/corruption_elite_pakistan_subset#evading_taxes"/>
+    <were_found_responsible_for rdf:resource="http://example.org/corruption_elite_pakistan_subset#bribery_and_kickbacks"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_142_Asset">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Asset"/>
+    <rdfs:label>PlaceholderEntity_142 (Asset)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#Fauji_Foundation">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Organization"/>
+    <rdfs:label>Fauji Foundation</rdfs:label>
+    <were_criticised_for rdf:resource="http://example.org/corruption_elite_pakistan_subset#obstruction_of_anti_corruption_probes"/>
+    <were_found_responsible_for rdf:resource="http://example.org/corruption_elite_pakistan_subset#corrupt_land_deals"/>
+    <were_indicted_for rdf:resource="http://example.org/corruption_elite_pakistan_subset#selective_application_of_law"/>
+    <allegedly_used rdf:resource="http://example.org/corruption_elite_pakistan_subset#rigging_of_contracts"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_48_Document">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Document"/>
+    <rdfs:label>PlaceholderEntity_48 (Document)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_73_Document">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Document"/>
+    <rdfs:label>PlaceholderEntity_73 (Document)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#Judiciary">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Other"/>
+    <rdfs:label>Judiciary</rdfs:label>
+    <allegedly_used rdf:resource="http://example.org/corruption_elite_pakistan_subset#abuse_of_state_gifts"/>
+    <was_charged_with rdf:resource="http://example.org/corruption_elite_pakistan_subset#underpricing_of_state_assets"/>
+    <were_accused_of_facilitating rdf:resource="http://example.org/corruption_elite_pakistan_subset#selective_application_of_law"/>
+    <were_involved_in rdf:resource="http://example.org/corruption_elite_pakistan_subset#corrupt_land_deals"/>
+    <were_linked_to rdf:resource="http://example.org/corruption_elite_pakistan_subset#bribery_and_kickbacks"/>
+    <were_linked_to rdf:resource="http://example.org/corruption_elite_pakistan_subset#diversion_of_aid_funds"/>
+    <were_criticised_for rdf:resource="http://example.org/corruption_elite_pakistan_subset#underpricing_of_state_assets"/>
+    <faced_allegations_of rdf:resource="http://example.org/corruption_elite_pakistan_subset#manipulation_of_procurement_tenders"/>
+    <were_alleged_to_have_laundered rdf:resource="http://example.org/corruption_elite_pakistan_subset#corrupt_land_deals"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#Tycoon_Malik_Riaz">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Person"/>
+    <rdfs:label>Tycoon Malik Riaz</rdfs:label>
+    <was_implicated_in rdf:resource="http://example.org/corruption_elite_pakistan_subset#obstruction_of_anti_corruption_probes"/>
+    <were_alleged_to_have_laundered rdf:resource="http://example.org/corruption_elite_pakistan_subset#evading_taxes"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#Auditor_General_of_Pakistan_AGP">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Location"/>
+    <rdfs:label>Auditor General of Pakistan (AGP)</rdfs:label>
+    <was_sentenced_for rdf:resource="http://example.org/corruption_elite_pakistan_subset#selective_application_of_law"/>
+    <was_sentenced_for rdf:resource="http://example.org/corruption_elite_pakistan_subset#misuse_of_public_funds"/>
+    <was_sentenced_for rdf:resource="http://example.org/corruption_elite_pakistan_subset#corrupt_land_deals"/>
+    <were_found_responsible_for rdf:resource="http://example.org/corruption_elite_pakistan_subset#abuse_of_state_gifts"/>
+    <were_alleged_to_have_laundered rdf:resource="http://example.org/corruption_elite_pakistan_subset#illegal_asset_accumulation"/>
+    <were_reported_to_have_benefited_from rdf:resource="http://example.org/corruption_elite_pakistan_subset#obstruction_of_anti_corruption_probes"/>
+    <were_accused_of rdf:resource="http://example.org/corruption_elite_pakistan_subset#abuse_of_state_gifts"/>
+    <allegedly_used rdf:resource="http://example.org/corruption_elite_pakistan_subset#illegal_asset_accumulation"/>
+    <reported_embezzling rdf:resource="http://example.org/corruption_elite_pakistan_subset#obstruction_of_anti_corruption_probes"/>
+    <investigated_for rdf:resource="http://example.org/corruption_elite_pakistan_subset#ghost_employees_payroll_fraud"/>
+    <were_linked_to rdf:resource="http://example.org/corruption_elite_pakistan_subset#evading_taxes"/>
+    <were_fined_for rdf:resource="http://example.org/corruption_elite_pakistan_subset#preferential_contracts_to_cronies"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#Transparency_International">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Person"/>
+    <rdfs:label>Transparency International</rdfs:label>
+    <investigated_for rdf:resource="http://example.org/corruption_elite_pakistan_subset#institutional_capture"/>
+    <were_suspected_of rdf:resource="http://example.org/corruption_elite_pakistan_subset#institutional_capture"/>
+    <were_alleged_to_have_laundered rdf:resource="http://example.org/corruption_elite_pakistan_subset#institutional_capture"/>
+    <were_reported_to_have_benefited_from rdf:resource="http://example.org/corruption_elite_pakistan_subset#selective_application_of_law"/>
+    <were_indicted_for rdf:resource="http://example.org/corruption_elite_pakistan_subset#illicit_wealth_accumulation_abroad"/>
+    <was_implicated_in rdf:resource="http://example.org/corruption_elite_pakistan_subset#misuse_of_public_funds"/>
+    <oversaw_misappropriation_of rdf:resource="http://example.org/corruption_elite_pakistan_subset#diversion_of_aid_funds"/>
+    <were_accused_of_facilitating rdf:resource="http://example.org/corruption_elite_pakistan_subset#underreporting_of_assets"/>
+    <were_convicted_of rdf:resource="http://example.org/corruption_elite_pakistan_subset#institutional_capture"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#Pakistan_Tehreek_e_Insaf_leaders">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Location"/>
+    <rdfs:label>Pakistan Tehreek-e-Insaf leaders</rdfs:label>
+    <faced_allegations_of rdf:resource="http://example.org/corruption_elite_pakistan_subset#selective_application_of_law"/>
+    <were_linked_to rdf:resource="http://example.org/corruption_elite_pakistan_subset#manipulation_of_procurement_tenders"/>
+    <were_accused_of_facilitating rdf:resource="http://example.org/corruption_elite_pakistan_subset#misuse_of_public_funds"/>
+    <was_implicated_in rdf:resource="http://example.org/corruption_elite_pakistan_subset#abuse_of_state_gifts"/>
+    <were_involved_in rdf:resource="http://example.org/corruption_elite_pakistan_subset#nepotistic_appointments"/>
+    <were_indicted_for rdf:resource="http://example.org/corruption_elite_pakistan_subset#ghost_employees_payroll_fraud"/>
+    <allegedly_used rdf:resource="http://example.org/corruption_elite_pakistan_subset#misuse_of_public_funds"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#Media_owners">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Other"/>
+    <rdfs:label>Media owners</rdfs:label>
+    <was_charged_with rdf:resource="http://example.org/corruption_elite_pakistan_subset#money_laundering_via_offshore_companies"/>
+    <were_alleged_to_have_laundered rdf:resource="http://example.org/corruption_elite_pakistan_subset#underreporting_of_assets"/>
+    <were_criticised_for rdf:resource="http://example.org/corruption_elite_pakistan_subset#underpricing_of_state_assets"/>
+    <reported_embezzling rdf:resource="http://example.org/corruption_elite_pakistan_subset#underreporting_of_assets"/>
+    <reported_embezzling rdf:resource="http://example.org/corruption_elite_pakistan_subset#rigging_of_contracts"/>
+    <were_linked_to rdf:resource="http://example.org/corruption_elite_pakistan_subset#illegal_asset_accumulation"/>
+    <were_indicted_for rdf:resource="http://example.org/corruption_elite_pakistan_subset#underpricing_of_state_assets"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_31_Other">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Other"/>
+    <rdfs:label>PlaceholderEntity_31 (Other)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_152_Person">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Person"/>
+    <rdfs:label>PlaceholderEntity_152 (Person)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_64_Organization">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Organization"/>
+    <rdfs:label>PlaceholderEntity_64 (Organization)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_118_Location">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Location"/>
+    <rdfs:label>PlaceholderEntity_118 (Location)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_82_Person">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Person"/>
+    <rdfs:label>PlaceholderEntity_82 (Person)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_50_Other">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Other"/>
+    <rdfs:label>PlaceholderEntity_50 (Other)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#illegal_asset_accumulation">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Asset"/>
+    <rdfs:label>illegal asset accumulation</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_34_Other">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Other"/>
+    <rdfs:label>PlaceholderEntity_34 (Other)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#Political_parties_elite">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Other"/>
+    <rdfs:label>Political parties' elite</rdfs:label>
+    <were_convicted_of rdf:resource="http://example.org/corruption_elite_pakistan_subset#evading_taxes"/>
+    <were_linked_to rdf:resource="http://example.org/corruption_elite_pakistan_subset#bribery_and_kickbacks"/>
+    <were_linked_to rdf:resource="http://example.org/corruption_elite_pakistan_subset#misuse_of_public_funds"/>
+    <reported_embezzling rdf:resource="http://example.org/corruption_elite_pakistan_subset#preferential_contracts_to_cronies"/>
+    <oversaw_misappropriation_of rdf:resource="http://example.org/corruption_elite_pakistan_subset#underpricing_of_state_assets"/>
+    <was_charged_with rdf:resource="http://example.org/corruption_elite_pakistan_subset#nepotistic_appointments"/>
+    <investigated_for rdf:resource="http://example.org/corruption_elite_pakistan_subset#diversion_of_aid_funds"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_128_Location">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Location"/>
+    <rdfs:label>PlaceholderEntity_128 (Location)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#Federal_ministers">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Other"/>
+    <rdfs:label>Federal ministers</rdfs:label>
+    <were_convicted_of rdf:resource="http://example.org/corruption_elite_pakistan_subset#evading_taxes"/>
+    <were_convicted_of rdf:resource="http://example.org/corruption_elite_pakistan_subset#selective_application_of_law"/>
+    <were_found_responsible_for rdf:resource="http://example.org/corruption_elite_pakistan_subset#selective_application_of_law"/>
+    <were_involved_in rdf:resource="http://example.org/corruption_elite_pakistan_subset#misuse_of_public_funds"/>
+    <investigated_for rdf:resource="http://example.org/corruption_elite_pakistan_subset#manipulation_of_privatization_deals"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#Rental_Power_Project_contractors">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Document"/>
+    <rdfs:label>Rental Power Project contractors</rdfs:label>
+    <were_convicted_of rdf:resource="http://example.org/corruption_elite_pakistan_subset#underpricing_of_state_assets"/>
+    <were_convicted_of rdf:resource="http://example.org/corruption_elite_pakistan_subset#diversion_of_aid_funds"/>
+    <were_convicted_of rdf:resource="http://example.org/corruption_elite_pakistan_subset#abuse_of_state_gifts"/>
+    <was_implicated_in rdf:resource="http://example.org/corruption_elite_pakistan_subset#illegal_asset_accumulation"/>
+    <was_sentenced_for rdf:resource="http://example.org/corruption_elite_pakistan_subset#illicit_wealth_accumulation_abroad"/>
+    <reported_embezzling rdf:resource="http://example.org/corruption_elite_pakistan_subset#obstruction_of_anti_corruption_probes"/>
+    <reported_embezzling rdf:resource="http://example.org/corruption_elite_pakistan_subset#bribery_and_kickbacks"/>
+    <were_found_responsible_for rdf:resource="http://example.org/corruption_elite_pakistan_subset#preferential_contracts_to_cronies"/>
+    <were_suspected_of rdf:resource="http://example.org/corruption_elite_pakistan_subset#selective_application_of_law"/>
+    <were_linked_to rdf:resource="http://example.org/corruption_elite_pakistan_subset#manipulation_of_privatization_deals"/>
+    <investigated_for rdf:resource="http://example.org/corruption_elite_pakistan_subset#manipulation_of_procurement_tenders"/>
+    <were_accused_of rdf:resource="http://example.org/corruption_elite_pakistan_subset#evading_taxes"/>
+    <was_charged_with rdf:resource="http://example.org/corruption_elite_pakistan_subset#preferential_contracts_to_cronies"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#Nawaz_Sharif">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Person"/>
+    <rdfs:label>Nawaz Sharif</rdfs:label>
+    <allegedly_used rdf:resource="http://example.org/corruption_elite_pakistan_subset#abuse_of_state_gifts"/>
+    <oversaw_misappropriation_of rdf:resource="http://example.org/corruption_elite_pakistan_subset#underpricing_of_state_assets"/>
+    <oversaw_misappropriation_of rdf:resource="http://example.org/corruption_elite_pakistan_subset#diversion_of_aid_funds"/>
+    <faced_allegations_of rdf:resource="http://example.org/corruption_elite_pakistan_subset#evading_taxes"/>
+    <were_linked_to rdf:resource="http://example.org/corruption_elite_pakistan_subset#manipulation_of_procurement_tenders"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_127_Asset">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Asset"/>
+    <rdfs:label>PlaceholderEntity_127 (Asset)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#were_fined_for">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>were fined for</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#evading_taxes">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Other"/>
+    <rdfs:label>evading taxes</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#abuse_of_state_gifts">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Other"/>
+    <rdfs:label>abuse of state gifts</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_18_Document">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Document"/>
+    <rdfs:label>PlaceholderEntity_18 (Document)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_14_Location">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Location"/>
+    <rdfs:label>PlaceholderEntity_14 (Location)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_20_Asset">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Asset"/>
+    <rdfs:label>PlaceholderEntity_20 (Asset)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_37_Location">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Location"/>
+    <rdfs:label>PlaceholderEntity_37 (Location)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_46_Person">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Person"/>
+    <rdfs:label>PlaceholderEntity_46 (Person)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_84_Location">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Location"/>
+    <rdfs:label>PlaceholderEntity_84 (Location)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#Punjab_bureaucracy">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Other"/>
+    <rdfs:label>Punjab bureaucracy</rdfs:label>
+    <was_charged_with rdf:resource="http://example.org/corruption_elite_pakistan_subset#underreporting_of_assets"/>
+    <were_convicted_of rdf:resource="http://example.org/corruption_elite_pakistan_subset#money_laundering_via_offshore_companies"/>
+    <were_linked_to rdf:resource="http://example.org/corruption_elite_pakistan_subset#underreporting_of_assets"/>
+    <allegedly_used rdf:resource="http://example.org/corruption_elite_pakistan_subset#manipulation_of_procurement_tenders"/>
+    <oversaw_misappropriation_of rdf:resource="http://example.org/corruption_elite_pakistan_subset#obstruction_of_anti_corruption_probes"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_13_Organization">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Organization"/>
+    <rdfs:label>PlaceholderEntity_13 (Organization)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_54_Other">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Other"/>
+    <rdfs:label>PlaceholderEntity_54 (Other)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_92_Organization">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Organization"/>
+    <rdfs:label>PlaceholderEntity_92 (Organization)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_57_Document">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Document"/>
+    <rdfs:label>PlaceholderEntity_57 (Document)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#Benazir_Income_Support_Programme_BISP">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Person"/>
+    <rdfs:label>Benazir Income Support Programme (BISP)</rdfs:label>
+    <were_accused_of rdf:resource="http://example.org/corruption_elite_pakistan_subset#illegal_asset_accumulation"/>
+    <were_accused_of rdf:resource="http://example.org/corruption_elite_pakistan_subset#evading_taxes"/>
+    <was_implicated_in rdf:resource="http://example.org/corruption_elite_pakistan_subset#misuse_of_public_funds"/>
+    <were_indicted_for rdf:resource="http://example.org/corruption_elite_pakistan_subset#manipulation_of_privatization_deals"/>
+    <investigated_for rdf:resource="http://example.org/corruption_elite_pakistan_subset#institutional_capture"/>
+    <allegedly_used rdf:resource="http://example.org/corruption_elite_pakistan_subset#selective_application_of_law"/>
+    <faced_allegations_of rdf:resource="http://example.org/corruption_elite_pakistan_subset#bribery_and_kickbacks"/>
+    <was_charged_with rdf:resource="http://example.org/corruption_elite_pakistan_subset#evading_taxes"/>
+    <reported_embezzling rdf:resource="http://example.org/corruption_elite_pakistan_subset#diversion_of_aid_funds"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#Real_estate_developers">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Asset"/>
+    <rdfs:label>Real estate developers</rdfs:label>
+    <oversaw_misappropriation_of rdf:resource="http://example.org/corruption_elite_pakistan_subset#institutional_capture"/>
+    <oversaw_misappropriation_of rdf:resource="http://example.org/corruption_elite_pakistan_subset#evading_taxes"/>
+    <were_suspected_of rdf:resource="http://example.org/corruption_elite_pakistan_subset#misuse_of_public_funds"/>
+    <were_alleged_to_have_laundered rdf:resource="http://example.org/corruption_elite_pakistan_subset#illegal_asset_accumulation"/>
+    <were_alleged_to_have_laundered rdf:resource="http://example.org/corruption_elite_pakistan_subset#institutional_capture"/>
+    <were_accused_of rdf:resource="http://example.org/corruption_elite_pakistan_subset#underreporting_of_assets"/>
+    <investigated_for rdf:resource="http://example.org/corruption_elite_pakistan_subset#obstruction_of_anti_corruption_probes"/>
+    <allegedly_used rdf:resource="http://example.org/corruption_elite_pakistan_subset#preferential_contracts_to_cronies"/>
+    <allegedly_used rdf:resource="http://example.org/corruption_elite_pakistan_subset#manipulation_of_procurement_tenders"/>
+    <were_reported_to_have_benefited_from rdf:resource="http://example.org/corruption_elite_pakistan_subset#evading_taxes"/>
+    <were_involved_in rdf:resource="http://example.org/corruption_elite_pakistan_subset#illicit_wealth_accumulation_abroad"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_40_Other">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Other"/>
+    <rdfs:label>PlaceholderEntity_40 (Other)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#National_Accountability_Bureau_NAB">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Person"/>
+    <rdfs:label>National Accountability Bureau (NAB)</rdfs:label>
+    <were_linked_to rdf:resource="http://example.org/corruption_elite_pakistan_subset#underreporting_of_assets"/>
+    <were_criticised_for rdf:resource="http://example.org/corruption_elite_pakistan_subset#abuse_of_state_gifts"/>
+    <was_charged_with rdf:resource="http://example.org/corruption_elite_pakistan_subset#underpricing_of_state_assets"/>
+    <were_fined_for rdf:resource="http://example.org/corruption_elite_pakistan_subset#underpricing_of_state_assets"/>
+    <were_accused_of_facilitating rdf:resource="http://example.org/corruption_elite_pakistan_subset#institutional_capture"/>
+    <faced_allegations_of rdf:resource="http://example.org/corruption_elite_pakistan_subset#ghost_employees_payroll_fraud"/>
+    <reported_embezzling rdf:resource="http://example.org/corruption_elite_pakistan_subset#nepotistic_appointments"/>
+    <oversaw_misappropriation_of rdf:resource="http://example.org/corruption_elite_pakistan_subset#manipulation_of_procurement_tenders"/>
+    <were_convicted_of rdf:resource="http://example.org/corruption_elite_pakistan_subset#illicit_wealth_accumulation_abroad"/>
+    <were_involved_in rdf:resource="http://example.org/corruption_elite_pakistan_subset#institutional_capture"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_149_Asset">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Asset"/>
+    <rdfs:label>PlaceholderEntity_149 (Asset)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#Pakistan_Muslim_League_Nawaz">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Location"/>
+    <rdfs:label>Pakistan Muslim League (Nawaz)</rdfs:label>
+    <oversaw_misappropriation_of rdf:resource="http://example.org/corruption_elite_pakistan_subset#evading_taxes"/>
+    <faced_allegations_of rdf:resource="http://example.org/corruption_elite_pakistan_subset#evading_taxes"/>
+    <was_sentenced_for rdf:resource="http://example.org/corruption_elite_pakistan_subset#illegal_asset_accumulation"/>
+    <were_reported_to_have_benefited_from rdf:resource="http://example.org/corruption_elite_pakistan_subset#underpricing_of_state_assets"/>
+    <investigated_for rdf:resource="http://example.org/corruption_elite_pakistan_subset#money_laundering_via_offshore_companies"/>
+    <were_indicted_for rdf:resource="http://example.org/corruption_elite_pakistan_subset#diversion_of_aid_funds"/>
+    <were_alleged_to_have_laundered rdf:resource="http://example.org/corruption_elite_pakistan_subset#preferential_contracts_to_cronies"/>
+    <were_found_responsible_for rdf:resource="http://example.org/corruption_elite_pakistan_subset#diversion_of_aid_funds"/>
+    <were_accused_of_facilitating rdf:resource="http://example.org/corruption_elite_pakistan_subset#manipulation_of_privatization_deals"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_107_Location">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Location"/>
+    <rdfs:label>PlaceholderEntity_107 (Location)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_136_Other">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Other"/>
+    <rdfs:label>PlaceholderEntity_136 (Other)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#were_suspected_of">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>were suspected of</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_79_Person">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Person"/>
+    <rdfs:label>PlaceholderEntity_79 (Person)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_141_Document">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Document"/>
+    <rdfs:label>PlaceholderEntity_141 (Document)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#Imran_Khan">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Person"/>
+    <rdfs:label>Imran Khan</rdfs:label>
+    <was_sentenced_for rdf:resource="http://example.org/corruption_elite_pakistan_subset#illegal_asset_accumulation"/>
+    <was_sentenced_for rdf:resource="http://example.org/corruption_elite_pakistan_subset#illicit_wealth_accumulation_abroad"/>
+    <were_found_responsible_for rdf:resource="http://example.org/corruption_elite_pakistan_subset#underpricing_of_state_assets"/>
+    <was_implicated_in rdf:resource="http://example.org/corruption_elite_pakistan_subset#selective_application_of_law"/>
+    <were_accused_of rdf:resource="http://example.org/corruption_elite_pakistan_subset#underpricing_of_state_assets"/>
+    <were_indicted_for rdf:resource="http://example.org/corruption_elite_pakistan_subset#abuse_of_state_gifts"/>
+    <reported_embezzling rdf:resource="http://example.org/corruption_elite_pakistan_subset#nepotistic_appointments"/>
+    <were_linked_to rdf:resource="http://example.org/corruption_elite_pakistan_subset#diversion_of_aid_funds"/>
+    <were_suspected_of rdf:resource="http://example.org/corruption_elite_pakistan_subset#corrupt_land_deals"/>
+    <oversaw_misappropriation_of rdf:resource="http://example.org/corruption_elite_pakistan_subset#money_laundering_via_offshore_companies"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#bribery_and_kickbacks">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Other"/>
+    <rdfs:label>bribery and kickbacks</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_85_Person">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Person"/>
+    <rdfs:label>PlaceholderEntity_85 (Person)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_68_Other">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Other"/>
+    <rdfs:label>PlaceholderEntity_68 (Other)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_63_Location">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Location"/>
+    <rdfs:label>PlaceholderEntity_63 (Location)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_153_Organization">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Organization"/>
+    <rdfs:label>PlaceholderEntity_153 (Organization)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_94_Other">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Other"/>
+    <rdfs:label>PlaceholderEntity_94 (Other)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#misuse_of_public_funds">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Other"/>
+    <rdfs:label>misuse of public funds</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_116_Location">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Location"/>
+    <rdfs:label>PlaceholderEntity_116 (Location)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_78_Person">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Person"/>
+    <rdfs:label>PlaceholderEntity_78 (Person)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#faced_allegations_of">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>faced allegations of</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_154_Organization">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Organization"/>
+    <rdfs:label>PlaceholderEntity_154 (Organization)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_44_Other">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Other"/>
+    <rdfs:label>PlaceholderEntity_44 (Other)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_123_Person">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Person"/>
+    <rdfs:label>PlaceholderEntity_123 (Person)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_83_Asset">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Asset"/>
+    <rdfs:label>PlaceholderEntity_83 (Asset)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_93_Location">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Location"/>
+    <rdfs:label>PlaceholderEntity_93 (Location)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_6_Location">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Location"/>
+    <rdfs:label>PlaceholderEntity_6 (Location)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_36_Organization">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Organization"/>
+    <rdfs:label>PlaceholderEntity_36 (Organization)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_70_Asset">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Asset"/>
+    <rdfs:label>PlaceholderEntity_70 (Asset)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_27_Document">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Document"/>
+    <rdfs:label>PlaceholderEntity_27 (Document)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_88_Location">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Location"/>
+    <rdfs:label>PlaceholderEntity_88 (Location)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_120_Location">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Location"/>
+    <rdfs:label>PlaceholderEntity_120 (Location)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_111_Location">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Location"/>
+    <rdfs:label>PlaceholderEntity_111 (Location)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#Customs_officials">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Person"/>
+    <rdfs:label>Customs officials</rdfs:label>
+    <were_criticised_for rdf:resource="http://example.org/corruption_elite_pakistan_subset#money_laundering_via_offshore_companies"/>
+    <were_suspected_of rdf:resource="http://example.org/corruption_elite_pakistan_subset#nepotistic_appointments"/>
+    <were_linked_to rdf:resource="http://example.org/corruption_elite_pakistan_subset#ghost_employees_payroll_fraud"/>
+    <was_implicated_in rdf:resource="http://example.org/corruption_elite_pakistan_subset#misuse_of_public_funds"/>
+    <was_implicated_in rdf:resource="http://example.org/corruption_elite_pakistan_subset#diversion_of_aid_funds"/>
+    <reported_embezzling rdf:resource="http://example.org/corruption_elite_pakistan_subset#selective_application_of_law"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_12_Document">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Document"/>
+    <rdfs:label>PlaceholderEntity_12 (Document)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_90_Location">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Location"/>
+    <rdfs:label>PlaceholderEntity_90 (Location)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_47_Document">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Document"/>
+    <rdfs:label>PlaceholderEntity_47 (Document)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_65_Location">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Location"/>
+    <rdfs:label>PlaceholderEntity_65 (Location)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#International_Consortium_of_Investigative_Journalists_ICIJ">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Person"/>
+    <rdfs:label>International Consortium of Investigative Journalists (ICIJ)</rdfs:label>
+    <investigated_for rdf:resource="http://example.org/corruption_elite_pakistan_subset#nepotistic_appointments"/>
+    <allegedly_used rdf:resource="http://example.org/corruption_elite_pakistan_subset#institutional_capture"/>
+    <were_found_responsible_for rdf:resource="http://example.org/corruption_elite_pakistan_subset#obstruction_of_anti_corruption_probes"/>
+    <were_found_responsible_for rdf:resource="http://example.org/corruption_elite_pakistan_subset#ghost_employees_payroll_fraud"/>
+    <oversaw_misappropriation_of rdf:resource="http://example.org/corruption_elite_pakistan_subset#corrupt_land_deals"/>
+    <faced_allegations_of rdf:resource="http://example.org/corruption_elite_pakistan_subset#evading_taxes"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_5_Organization">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Organization"/>
+    <rdfs:label>PlaceholderEntity_5 (Organization)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_135_Asset">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Asset"/>
+    <rdfs:label>PlaceholderEntity_135 (Asset)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_30_Location">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Location"/>
+    <rdfs:label>PlaceholderEntity_30 (Location)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_53_Organization">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Organization"/>
+    <rdfs:label>PlaceholderEntity_53 (Organization)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#Supreme_Court_of_Pakistan">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Location"/>
+    <rdfs:label>Supreme Court of Pakistan</rdfs:label>
+    <were_involved_in rdf:resource="http://example.org/corruption_elite_pakistan_subset#manipulation_of_privatization_deals"/>
+    <were_alleged_to_have_laundered rdf:resource="http://example.org/corruption_elite_pakistan_subset#rigging_of_contracts"/>
+    <were_criticised_for rdf:resource="http://example.org/corruption_elite_pakistan_subset#illicit_wealth_accumulation_abroad"/>
+    <was_sentenced_for rdf:resource="http://example.org/corruption_elite_pakistan_subset#manipulation_of_procurement_tenders"/>
+    <were_suspected_of rdf:resource="http://example.org/corruption_elite_pakistan_subset#corrupt_land_deals"/>
+    <were_suspected_of rdf:resource="http://example.org/corruption_elite_pakistan_subset#illegal_asset_accumulation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_146_Location">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Location"/>
+    <rdfs:label>PlaceholderEntity_146 (Location)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_119_Person">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Person"/>
+    <rdfs:label>PlaceholderEntity_119 (Person)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_96_Other">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Other"/>
+    <rdfs:label>PlaceholderEntity_96 (Other)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_148_Location">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Location"/>
+    <rdfs:label>PlaceholderEntity_148 (Location)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_134_Location">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Location"/>
+    <rdfs:label>PlaceholderEntity_134 (Location)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_9_Person">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Person"/>
+    <rdfs:label>PlaceholderEntity_9 (Person)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_77_Asset">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Asset"/>
+    <rdfs:label>PlaceholderEntity_77 (Asset)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_99_Document">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Document"/>
+    <rdfs:label>PlaceholderEntity_99 (Document)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#were_accused_of">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>were accused of</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_98_Person">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Person"/>
+    <rdfs:label>PlaceholderEntity_98 (Person)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#Bahria_Foundation">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Organization"/>
+    <rdfs:label>Bahria Foundation</rdfs:label>
+    <were_linked_to rdf:resource="http://example.org/corruption_elite_pakistan_subset#nepotistic_appointments"/>
+    <oversaw_misappropriation_of rdf:resource="http://example.org/corruption_elite_pakistan_subset#illicit_wealth_accumulation_abroad"/>
+    <were_involved_in rdf:resource="http://example.org/corruption_elite_pakistan_subset#selective_application_of_law"/>
+    <faced_allegations_of rdf:resource="http://example.org/corruption_elite_pakistan_subset#money_laundering_via_offshore_companies"/>
+    <faced_allegations_of rdf:resource="http://example.org/corruption_elite_pakistan_subset#illicit_wealth_accumulation_abroad"/>
+    <were_criticised_for rdf:resource="http://example.org/corruption_elite_pakistan_subset#ghost_employees_payroll_fraud"/>
+    <were_reported_to_have_benefited_from rdf:resource="http://example.org/corruption_elite_pakistan_subset#manipulation_of_privatization_deals"/>
+    <were_accused_of rdf:resource="http://example.org/corruption_elite_pakistan_subset#corrupt_land_deals"/>
+    <was_charged_with rdf:resource="http://example.org/corruption_elite_pakistan_subset#underreporting_of_assets"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_8_Location">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Location"/>
+    <rdfs:label>PlaceholderEntity_8 (Location)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_91_Organization">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Organization"/>
+    <rdfs:label>PlaceholderEntity_91 (Organization)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#Pakistan_Army">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Location"/>
+    <rdfs:label>Pakistan Army</rdfs:label>
+    <were_convicted_of rdf:resource="http://example.org/corruption_elite_pakistan_subset#illicit_wealth_accumulation_abroad"/>
+    <were_convicted_of rdf:resource="http://example.org/corruption_elite_pakistan_subset#institutional_capture"/>
+    <were_linked_to rdf:resource="http://example.org/corruption_elite_pakistan_subset#underpricing_of_state_assets"/>
+    <were_linked_to rdf:resource="http://example.org/corruption_elite_pakistan_subset#bribery_and_kickbacks"/>
+    <were_fined_for rdf:resource="http://example.org/corruption_elite_pakistan_subset#preferential_contracts_to_cronies"/>
+    <were_accused_of rdf:resource="http://example.org/corruption_elite_pakistan_subset#manipulation_of_privatization_deals"/>
+    <oversaw_misappropriation_of rdf:resource="http://example.org/corruption_elite_pakistan_subset#ghost_employees_payroll_fraud"/>
+    <reported_embezzling rdf:resource="http://example.org/corruption_elite_pakistan_subset#selective_application_of_law"/>
+    <were_indicted_for rdf:resource="http://example.org/corruption_elite_pakistan_subset#preferential_contracts_to_cronies"/>
+    <was_sentenced_for rdf:resource="http://example.org/corruption_elite_pakistan_subset#diversion_of_aid_funds"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_115_Location">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Location"/>
+    <rdfs:label>PlaceholderEntity_115 (Location)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_108_Organization">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Organization"/>
+    <rdfs:label>PlaceholderEntity_108 (Organization)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#institutional_capture">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Other"/>
+    <rdfs:label>institutional capture</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#manipulation_of_procurement_tenders">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Other"/>
+    <rdfs:label>manipulation of procurement tenders</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_66_Organization">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Organization"/>
+    <rdfs:label>PlaceholderEntity_66 (Organization)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#money_laundering_via_offshore_companies">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Other"/>
+    <rdfs:label>money laundering via offshore companies</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#manipulation_of_privatization_deals">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Other"/>
+    <rdfs:label>manipulation of privatization deals</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_67_Document">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Document"/>
+    <rdfs:label>PlaceholderEntity_67 (Document)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#nepotistic_appointments">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Other"/>
+    <rdfs:label>nepotistic appointments</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#Tax_officials">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Other"/>
+    <rdfs:label>Tax officials</rdfs:label>
+    <was_charged_with rdf:resource="http://example.org/corruption_elite_pakistan_subset#underreporting_of_assets"/>
+    <was_charged_with rdf:resource="http://example.org/corruption_elite_pakistan_subset#institutional_capture"/>
+    <were_linked_to rdf:resource="http://example.org/corruption_elite_pakistan_subset#manipulation_of_privatization_deals"/>
+    <were_involved_in rdf:resource="http://example.org/corruption_elite_pakistan_subset#corrupt_land_deals"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_112_Asset">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Asset"/>
+    <rdfs:label>PlaceholderEntity_112 (Asset)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_95_Organization">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Organization"/>
+    <rdfs:label>PlaceholderEntity_95 (Organization)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_51_Organization">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Organization"/>
+    <rdfs:label>PlaceholderEntity_51 (Organization)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#allegedly_used">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>allegedly used</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_114_Location">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Location"/>
+    <rdfs:label>PlaceholderEntity_114 (Location)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#were_convicted_of">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>were convicted of</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_147_Asset">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Asset"/>
+    <rdfs:label>PlaceholderEntity_147 (Asset)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#were_criticised_for">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>were criticised for</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_139_Organization">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Organization"/>
+    <rdfs:label>PlaceholderEntity_139 (Organization)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#was_sentenced_for">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>was sentenced for</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_28_Document">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Document"/>
+    <rdfs:label>PlaceholderEntity_28 (Document)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_100_Person">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Person"/>
+    <rdfs:label>PlaceholderEntity_100 (Person)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#Asif_Ali_Zardari">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Person"/>
+    <rdfs:label>Asif Ali Zardari</rdfs:label>
+    <were_alleged_to_have_laundered rdf:resource="http://example.org/corruption_elite_pakistan_subset#rigging_of_contracts"/>
+    <were_linked_to rdf:resource="http://example.org/corruption_elite_pakistan_subset#ghost_employees_payroll_fraud"/>
+    <were_reported_to_have_benefited_from rdf:resource="http://example.org/corruption_elite_pakistan_subset#misuse_of_public_funds"/>
+    <were_fined_for rdf:resource="http://example.org/corruption_elite_pakistan_subset#manipulation_of_procurement_tenders"/>
+    <were_fined_for rdf:resource="http://example.org/corruption_elite_pakistan_subset#underpricing_of_state_assets"/>
+    <were_criticised_for rdf:resource="http://example.org/corruption_elite_pakistan_subset#corrupt_land_deals"/>
+    <investigated_for rdf:resource="http://example.org/corruption_elite_pakistan_subset#diversion_of_aid_funds"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#were_indicted_for">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>were indicted for</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_38_Asset">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Asset"/>
+    <rdfs:label>PlaceholderEntity_38 (Asset)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_126_Asset">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Asset"/>
+    <rdfs:label>PlaceholderEntity_126 (Asset)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_24_Organization">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Organization"/>
+    <rdfs:label>PlaceholderEntity_24 (Organization)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_140_Person">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Person"/>
+    <rdfs:label>PlaceholderEntity_140 (Person)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_16_Asset">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Asset"/>
+    <rdfs:label>PlaceholderEntity_16 (Asset)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_121_Person">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Person"/>
+    <rdfs:label>PlaceholderEntity_121 (Person)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_104_Location">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Location"/>
+    <rdfs:label>PlaceholderEntity_104 (Location)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#were_accused_of_facilitating">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>were accused of facilitating</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_74_Organization">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Organization"/>
+    <rdfs:label>PlaceholderEntity_74 (Organization)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#ghost_employees_payroll_fraud">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Other"/>
+    <rdfs:label>ghost employees payroll fraud</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_21_Asset">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Asset"/>
+    <rdfs:label>PlaceholderEntity_21 (Asset)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_23_Asset">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Asset"/>
+    <rdfs:label>PlaceholderEntity_23 (Asset)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_39_Asset">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Asset"/>
+    <rdfs:label>PlaceholderEntity_39 (Asset)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_80_Asset">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Asset"/>
+    <rdfs:label>PlaceholderEntity_80 (Asset)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_76_Organization">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Organization"/>
+    <rdfs:label>PlaceholderEntity_76 (Organization)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#was_implicated_in">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>was implicated in</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_113_Document">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Document"/>
+    <rdfs:label>PlaceholderEntity_113 (Document)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_45_Asset">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Asset"/>
+    <rdfs:label>PlaceholderEntity_45 (Asset)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_105_Asset">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Asset"/>
+    <rdfs:label>PlaceholderEntity_105 (Asset)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_59_Other">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Other"/>
+    <rdfs:label>PlaceholderEntity_59 (Other)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_97_Organization">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Organization"/>
+    <rdfs:label>PlaceholderEntity_97 (Organization)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_3_Location">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Location"/>
+    <rdfs:label>PlaceholderEntity_3 (Location)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_10_Location">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Location"/>
+    <rdfs:label>PlaceholderEntity_10 (Location)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_11_Other">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Other"/>
+    <rdfs:label>PlaceholderEntity_11 (Other)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#obstruction_of_anti_corruption_probes">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Other"/>
+    <rdfs:label>obstruction of anti-corruption probes</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_145_Location">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Location"/>
+    <rdfs:label>PlaceholderEntity_145 (Location)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_86_Location">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Location"/>
+    <rdfs:label>PlaceholderEntity_86 (Location)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_144_Person">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Person"/>
+    <rdfs:label>PlaceholderEntity_144 (Person)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_87_Document">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Document"/>
+    <rdfs:label>PlaceholderEntity_87 (Document)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_33_Location">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Location"/>
+    <rdfs:label>PlaceholderEntity_33 (Location)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_137_Asset">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Asset"/>
+    <rdfs:label>PlaceholderEntity_137 (Asset)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_58_Document">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Document"/>
+    <rdfs:label>PlaceholderEntity_58 (Document)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_138_Person">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Person"/>
+    <rdfs:label>PlaceholderEntity_138 (Person)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#selective_application_of_law">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Other"/>
+    <rdfs:label>selective application of law</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_32_Asset">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Asset"/>
+    <rdfs:label>PlaceholderEntity_32 (Asset)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_125_Document">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Document"/>
+    <rdfs:label>PlaceholderEntity_125 (Document)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#were_reported_to_have_benefited_from">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>were reported to have benefited from</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_43_Asset">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Asset"/>
+    <rdfs:label>PlaceholderEntity_43 (Asset)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_62_Asset">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Asset"/>
+    <rdfs:label>PlaceholderEntity_62 (Asset)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_69_Location">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Location"/>
+    <rdfs:label>PlaceholderEntity_69 (Location)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#diversion_of_aid_funds">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Other"/>
+    <rdfs:label>diversion of aid funds</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_124_Other">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Other"/>
+    <rdfs:label>PlaceholderEntity_124 (Other)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_89_Other">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Other"/>
+    <rdfs:label>PlaceholderEntity_89 (Other)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_122_Other">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Other"/>
+    <rdfs:label>PlaceholderEntity_122 (Other)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_132_Other">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Other"/>
+    <rdfs:label>PlaceholderEntity_132 (Other)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_4_Document">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Document"/>
+    <rdfs:label>PlaceholderEntity_4 (Document)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#Person">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_7_Location">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Location"/>
+    <rdfs:label>PlaceholderEntity_7 (Location)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_29_Person">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Person"/>
+    <rdfs:label>PlaceholderEntity_29 (Person)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_75_Asset">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Asset"/>
+    <rdfs:label>PlaceholderEntity_75 (Asset)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_52_Asset">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Asset"/>
+    <rdfs:label>PlaceholderEntity_52 (Asset)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_17_Other">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Other"/>
+    <rdfs:label>PlaceholderEntity_17 (Other)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_22_Location">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Location"/>
+    <rdfs:label>PlaceholderEntity_22 (Location)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_42_Organization">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Organization"/>
+    <rdfs:label>PlaceholderEntity_42 (Organization)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#preferential_contracts_to_cronies">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Document"/>
+    <rdfs:label>preferential contracts to cronies</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#Other">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_55_Other">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Other"/>
+    <rdfs:label>PlaceholderEntity_55 (Other)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_1_Asset">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Asset"/>
+    <rdfs:label>PlaceholderEntity_1 (Asset)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_103_Location">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Location"/>
+    <rdfs:label>PlaceholderEntity_103 (Location)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_110_Organization">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Organization"/>
+    <rdfs:label>PlaceholderEntity_110 (Organization)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_101_Other">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Other"/>
+    <rdfs:label>PlaceholderEntity_101 (Other)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_143_Asset">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Asset"/>
+    <rdfs:label>PlaceholderEntity_143 (Asset)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_60_Asset">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Asset"/>
+    <rdfs:label>PlaceholderEntity_60 (Asset)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_81_Document">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Document"/>
+    <rdfs:label>PlaceholderEntity_81 (Document)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_106_Other">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Other"/>
+    <rdfs:label>PlaceholderEntity_106 (Other)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_41_Document">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Document"/>
+    <rdfs:label>PlaceholderEntity_41 (Document)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_56_Asset">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Asset"/>
+    <rdfs:label>PlaceholderEntity_56 (Asset)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_61_Organization">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Organization"/>
+    <rdfs:label>PlaceholderEntity_61 (Organization)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_19_Organization">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Organization"/>
+    <rdfs:label>PlaceholderEntity_19 (Organization)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#illicit_wealth_accumulation_abroad">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Other"/>
+    <rdfs:label>illicit wealth accumulation abroad</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#underreporting_of_assets">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Asset"/>
+    <rdfs:label>underreporting of assets</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_49_Document">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Document"/>
+    <rdfs:label>PlaceholderEntity_49 (Document)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_2_Location">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Location"/>
+    <rdfs:label>PlaceholderEntity_2 (Location)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_35_Other">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Other"/>
+    <rdfs:label>PlaceholderEntity_35 (Other)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#underpricing_of_state_assets">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Asset"/>
+    <rdfs:label>underpricing of state assets</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#were_found_responsible_for">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>were found responsible for</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#reported_embezzling">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>reported embezzling</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_151_Person">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Person"/>
+    <rdfs:label>PlaceholderEntity_151 (Person)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#Location">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_15_Organization">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Organization"/>
+    <rdfs:label>PlaceholderEntity_15 (Organization)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#were_linked_to">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>were linked to</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#investigated_for">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>investigated for</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_102_Location">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Location"/>
+    <rdfs:label>PlaceholderEntity_102 (Location)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_117_Asset">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Asset"/>
+    <rdfs:label>PlaceholderEntity_117 (Asset)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#were_involved_in">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>were involved in</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_26_Location">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Location"/>
+    <rdfs:label>PlaceholderEntity_26 (Location)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#were_alleged_to_have_laundered">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>were alleged to have laundered</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_72_Person">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Person"/>
+    <rdfs:label>PlaceholderEntity_72 (Person)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_71_Location">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Location"/>
+    <rdfs:label>PlaceholderEntity_71 (Location)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#rigging_of_contracts">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Document"/>
+    <rdfs:label>rigging of contracts</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_109_Document">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Document"/>
+    <rdfs:label>PlaceholderEntity_109 (Document)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#Asset">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#was_charged_with">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>was charged with</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_131_Asset">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Asset"/>
+    <rdfs:label>PlaceholderEntity_131 (Asset)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#Document">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#Organization">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/corruption_elite_pakistan_subset#PlaceholderEntity_130_Person">
+    <rdf:type rdf:resource="http://example.org/corruption_elite_pakistan_subset#Person"/>
+    <rdfs:label>PlaceholderEntity_130 (Person)</rdfs:label>
+  </rdf:Description>
+</rdf:RDF>
